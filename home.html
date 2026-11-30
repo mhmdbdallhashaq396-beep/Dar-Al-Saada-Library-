@@ -1,0 +1,81 @@
+
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#082d78"><title>الرئيسية | مكتبة دار السعادة</title><style>
+:root{--navy:#062b75;--blue:#0846a6;--gold:#e8b51b;--ink:#082c70;--pale:#f2f6ff;--line:#cbd7ec}
+*{box-sizing:border-box}html{min-height:100%;background:#f5f7fc}body{margin:0;color:var(--ink);font-family:Tahoma,Arial,sans-serif;direction:rtl}button,input{font:inherit}button{cursor:pointer}.page{min-height:100svh;position:relative;overflow:hidden;background:#fff}
+/* Login: proportions and visual hierarchy follow the left reference screen */
+.login-page{padding:0 0 0;background:linear-gradient(180deg,#092e79 0 7%,#fff 7% 82%,#0a347e 82% 100%)}
+.login-page:before{content:"";position:absolute;z-index:0;top:0;left:-9%;width:118%;height:350px;border-bottom:9px solid var(--gold);border-radius:0 0 52% 40%;background:linear-gradient(145deg,#08296e 0 15%,#fff 15% 100%);box-shadow:0 6px 0 #e8b51b}
+.login-page:after{content:"";position:absolute;z-index:0;bottom:0;left:0;right:0;height:155px;background:linear-gradient(160deg,transparent 0 34%,#fff 34% 42%,#0a347e 42% 100%);border-top:5px solid var(--gold)}
+.login-shell{position:relative;z-index:1;width:min(100%,580px);min-height:100svh;margin:auto;padding:30px 22px 0;display:flex;flex-direction:column}
+.login-brand{text-align:center;padding:0 12px 17px;flex:0 0 auto}
+.login-logo{display:block;width:min(80%,300px);height:150px;object-fit:contain;margin:0 auto -2px}
+.login-brand h1{font-size:clamp(30px,7vw,40px);line-height:1.1;margin:0;color:#082f80;font-weight:900;text-shadow:0 2px 0 #f3d36b}
+.login-brand .english{font:700 clamp(27px,6vw,37px) Georgia,serif;margin:1px 0 4px;color:#082b70}
+.login-brand .sub{font-weight:bold;font-size:16px;margin:2px 0;color:#092e73}
+.login-brand .tagline{display:inline-block;background:#092e7a;color:#ffdb45;border-radius:28px;padding:10px 24px;font-size:18px;font-weight:bold;margin-top:12px;box-shadow:0 3px 0 #d8a719}
+.login-card{background:#fff;border:1px solid #d7e0f0;border-radius:30px;padding:19px 23px 22px;box-shadow:0 8px 24px #052b6c20;margin:0 auto;width:100%;max-width:530px;position:relative;z-index:2}
+.card-heading{display:flex;justify-content:center;align-items:center;gap:14px;font-size:27px;font-weight:900;margin:0 0 17px;color:#092f7d}
+.person-icon{font-size:35px;color:#0744a5}
+.field{height:62px;border:1.5px solid #c8d4e8;border-radius:17px;display:flex;align-items:center;gap:12px;padding:0 16px;margin:11px 0;background:#fff;box-shadow:inset 0 1px 2px #092e7808}
+.field-icon{font-size:24px;color:#0b398f;flex:0 0 auto}.field input{border:0;outline:0;min-width:0;flex:1;background:transparent;color:#17376f;font-size:18px;text-align:right}.field input::placeholder{color:#7b8090;opacity:1}
+.primary{height:66px;width:100%;border:0;border-radius:22px;color:#fff;background:linear-gradient(110deg,#0649b2,#06266c);font-size:23px;font-weight:900;box-shadow:0 5px 0 #d4dceb,0 8px 15px #05265d28;margin-top:8px}
+.forgot{border:0;background:transparent;text-decoration:underline;color:#06429b;font-size:18px;font-weight:bold;margin:13px auto 5px;display:block}
+.or{display:flex;align-items:center;gap:10px;margin:8px 0 10px;color:#b28a05;font-size:18px;font-weight:bold}.or:before,.or:after{content:"";height:2px;background:linear-gradient(90deg,transparent,#e2b52a);flex:1}.or:after{background:linear-gradient(90deg,#e2b52a,transparent)}
+.create{width:100%;height:59px;border:2px solid #0a347f;border-radius:19px;background:#fff;color:#092e79;font-size:21px;font-weight:900}
+.login-footer{position:relative;z-index:2;margin:auto auto 0;text-align:center;color:#ffdc45;font-size:20px;font-weight:bold;padding:20px 12px 17px;text-shadow:0 1px 2px #08235d}
+.hint{display:none;background:#fff7dc;border:1px solid #e8d18b;color:#725500;border-radius:12px;padding:9px 12px;text-align:center;margin-top:10px;font-size:13px;line-height:1.6}
+/* Home screen follows the right reference screen */
+.home-page{background:#edf2fc;padding-bottom:82px;min-height:100svh}
+.topbar{height:104px;padding:10px 15px;background:linear-gradient(110deg,#05286f,#08449e);color:#fff;display:flex;align-items:center;gap:12px;direction:ltr;position:relative;z-index:2}
+.menu-btn,.notify-btn{border:0;background:transparent;color:#fff;font-size:29px;line-height:1;padding:6px;flex:0 0 auto}
+.brand-head{display:flex;align-items:center;gap:11px;direction:rtl;flex:1;min-width:0}
+.brand-head img{width:70px;height:70px;border-radius:50%;border:3px solid #e8bb2c;background:#fff;object-fit:contain;padding:3px;flex:0 0 auto}
+.brand-head .brand-text{min-width:0;text-align:right}.brand-head h1{font-size:22px;line-height:1.25;margin:0;font-weight:900;white-space:nowrap}.brand-head .en{font:700 19px Georgia,serif;margin:0}.brand-head .slogan{font-size:15px;color:#ffdb45;font-weight:bold;margin-top:3px;white-space:nowrap}
+.notify-btn{position:relative;font-size:27px}.notify-btn:after{content:"";position:absolute;top:3px;right:4px;width:8px;height:8px;border-radius:50%;background:#ef4444;border:2px solid #fff}
+.hero{margin:14px 14px 0;border-radius:22px;overflow:hidden;position:relative;min-height:190px;background:#082d78;box-shadow:0 5px 16px #082d7820}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.43}
+.hero-content{position:relative;padding:24px 20px;color:#fff;text-align:right}.hero h2{font-size:25px;margin:0 0 8px;font-weight:900}.hero p{font-size:15px;line-height:1.8;margin:0}
+.section{padding:18px 15px}.section-title{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}.section-title h2{font-size:20px;margin:0;font-weight:900}.section-title a{color:#0846a6;text-decoration:none;font-size:14px;font-weight:bold}
+.services{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+.service{background:#fff;border:1px solid #d8e2f2;border-radius:17px;padding:15px 12px;box-shadow:0 3px 12px #082d7808}
+.service .ico{font-size:27px;margin-bottom:8px}.service h3{font-size:16px;margin:0 0 5px}.service p{font-size:12px;line-height:1.6;color:#65738c;margin:0}
+.action-row{display:flex;gap:10px;margin-top:14px}.action{flex:1;border:0;border-radius:14px;padding:13px 8px;background:#0846a6;color:white;font-weight:bold;font-size:14px;text-align:center;text-decoration:none}.action.gold{background:#e8b51b;color:#092e73}
+.bottom-nav{position:fixed;bottom:0;left:0;right:0;z-index:5;height:72px;background:#fff;border-top:1px solid #d8e2f2;display:flex;justify-content:space-around;align-items:center;box-shadow:0 -4px 15px #082d780c}
+.bottom-nav a{color:#52617b;text-decoration:none;font-size:12px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:4px}.bottom-nav b{font-size:21px;color:#0846a6}
+@media(min-width:700px){.services{grid-template-columns:repeat(4,minmax(0,1fr))}.hero{min-height:250px;margin:20px auto 0;max-width:1000px}.section{max-width:1050px;margin:auto}.topbar{padding-inline:calc((100% - 1050px)/2)}}
+</style></head><body>
+<div class="page home-page">
+<header class="topbar">
+<button class="menu-btn" onclick="toggleMenu()">☰</button>
+<div class="brand-head">
+<img src="assets/dar-al-saada-logo.jpg" alt="شعار مكتبة دار السعادة">
+<div class="brand-text"><h1>مكتبة دار السعادة</h1><div class="en">Dar Al Saada</div><div class="slogan">للطباعة والنشر والخدمات المكتبية</div></div>
+</div>
+<button class="notify-btn" onclick="toast('لا توجد إشعارات جديدة')">♧</button>
+</header>
+<div class="hero">
+<img src="assets/library-hero.jpg" alt="مكتبة دار السعادة">
+<div class="hero-content"><h2>مرحباً بكم في مكتبة دار السعادة</h2><p>خدمات الطباعة والنشر والتصميم والخدمات المكتبية والإلكترونية بجودة واهتمام</p></div>
+</div>
+<section class="section">
+<div class="section-title"><h2>خدماتنا</h2><a href="#services">عرض الكل ←</a></div>
+<div class="services" id="services">
+<div class="service"><div class="ico">🖨️</div><h3>الطباعة والتصوير</h3><p>طباعة المستندات والبحوث والكتب والتصوير بجودة مناسبة</p></div>
+<div class="service"><div class="ico">🎨</div><h3>التصميم والإعلانات</h3><p>تصميم الإعلانات والشعارات والأغلفة والمواد الدعائية</p></div>
+<div class="service"><div class="ico">📚</div><h3>إعداد الكتب والنشر</h3><p>تنسيق الكتب والبحوث وتجهيزها للطباعة والنشر</p></div>
+<div class="service"><div class="ico">💻</div><h3>الخدمات الإلكترونية</h3><p>خدمات الحاسوب والكتابة والتنسيق والملفات الرقمية</p></div>
+</div>
+<div class="action-row"><a class="action" href="https://wa.me/249124380160" target="_blank">اطلب خدمتك عبر واتساب</a><a class="action gold" href="#contact">تواصل معنا</a></div>
+</section>
+<section class="section" id="contact">
+<div class="section-title"><h2>تواصل مع مكتبة دار السعادة</h2></div>
+<div class="service"><h3>نحن في خدمتك</h3><p>للطلب والاستفسار عن خدمات الطباعة والتصميم والنشر، تواصل معنا عبر واتساب.</p><div class="action-row"><a class="action" href="https://wa.me/249124380160" target="_blank">مراسلتنا عبر واتساب</a></div></div>
+</section>
+<nav class="bottom-nav">
+<a href="home.html"><b>⌂</b>الرئيسية</a><a href="#services"><b>▦</b>خدماتنا</a><a href="#contact"><b>☎</b>اتصل بنا</a><a href="index.html"><b>↪</b>تسجيل الدخول</a>
+</nav>
+</div>
+<script>
+function toast(message){let t=document.getElementById('toast');if(!t){t=document.createElement('div');t.id='toast';t.style.cssText='position:fixed;z-index:20;bottom:85px;left:15px;right:15px;background:#082d78;color:#fff;padding:14px;border-radius:12px;text-align:center;font-weight:bold';document.body.appendChild(t)}t.textContent=message;t.style.display='block';clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.style.display='none',2600)}
+function toggleMenu(){toast('القائمة الرئيسية - مكتبة دار السعادة')}
+</script></body></html>
