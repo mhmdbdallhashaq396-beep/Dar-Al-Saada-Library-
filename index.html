@@ -1,1 +1,160 @@
 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مكتبة دار السعادة - Dar Al Saada</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Tahoma,Arial;background:#f3f6fc;color:#17264a}
+header{background:#082b72;color:white;padding:20px;border-bottom:4px solid #e6b52c}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{background:white;border:3px solid #e6b52c;border-radius:50%;padding:12px;font-size:30px}
+h1{font-size:21px;margin:0}
+header p{color:#ffdc70;margin:6px 0}
+nav{display:flex;justify-content:space-around;flex-wrap:wrap;gap:12px;padding:15px;background:white;position:sticky;top:0;z-index:2}
+nav a{text-decoration:none;color:#082b72;font-weight:bold;font-size:13px}
+.container{max-width:950px;margin:auto;padding:16px}
+.hero{background:linear-gradient(120deg,#082b72,#1762c4);color:white;text-align:center;padding:35px 15px;border-radius:20px;border-bottom:5px solid #e6b52c}
+.hero h2{font-size:26px}
+.hero p{line-height:2}
+.gold{color:#ffdc70}
+.btn{display:inline-block;background:#e6b52c;color:#10275b;padding:13px 22px;border-radius:25px;text-decoration:none;font-weight:bold;margin:8px}
+.search{width:100%;padding:15px;border:1px solid #ccd5e5;border-radius:30px;font-size:16px;margin:20px 0}
+.title{text-align:center;color:#082b72;margin:30px 0 20px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.card{background:white;border:1px solid #e4e9f3;border-radius:16px;padding:20px 8px;text-align:center;box-shadow:0 3px 10px #0000000b}
+.icon{font-size:35px}
+.card h3{font-size:16px;color:#082b72}
+.card p{font-size:13px;color:#667085;line-height:1.8}
+.panel{background:white;padding:18px;border-radius:16px;margin-top:15px;line-height:2}
+footer{background:#061d50;color:white;text-align:center;padding:25px 12px;margin-top:30px;line-height:2}
+footer strong{color:#ffdc70}
+@media(min-width:650px){.grid{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="brand">
+<div class="logo">📚</div>
+<div>
+<h1>مكتبة دار السعادة</h1>
+<p>Dar Al Saada</p>
+</div>
+</div>
+<p>للطباعة والتصميم والخدمات الرقمية</p>
+</header>
+
+<nav>
+<a href="#home">الرئيسية</a>
+<a href="#books">الكتب والمقررات</a>
+<a href="#services">الخدمات</a>
+<a href="#orders">الطلبات</a>
+<a href="#payment">الدفع</a>
+<a href="#contact">اتصل بنا</a>
+</nav>
+
+<main class="container">
+
+<section class="hero" id="home">
+<h2>مرحباً بكم في مكتبة دار السعادة</h2>
+<p>كل ما تحتاجه من كتب ومقررات دراسية وطباعة وتصميم وخدمات رقمية في مكان واحد.</p>
+<strong class="gold">الجودة والإبداع في خدمة أعمالكم</strong>
+<br>
+<a class="btn" href="#services">اكتشف خدماتنا</a>
+<a class="btn" href="#orders">اطلب الآن</a>
+</section>
+
+<input class="search" id="search" type="search" placeholder="ابحث عن كتاب أو خدمة...">
+
+<section id="books">
+<h2 class="title">📚 الكتب والمقررات الدراسية</h2>
+<div class="grid">
+<div class="card"><div class="icon">📘</div><h3>المرحلة الابتدائية</h3><p>المقررات والمواد الدراسية</p></div>
+<div class="card"><div class="icon">📗</div><h3>المرحلة الإعدادية</h3><p>الكتب والمناهج التعليمية</p></div>
+<div class="card"><div class="icon">📕</div><h3>المرحلة الثانوية</h3><p>جميع المواد الدراسية</p></div>
+<div class="card"><div class="icon">📚</div><h3>الكتب الثقافية</h3><p>الأدب والفكر والثقافة</p></div>
+</div>
+</section>
+
+<section id="services">
+<h2 class="title">خدمات المكتبة</h2>
+<div class="grid">
+<div class="card"><div class="icon">🖨️</div><h3>الطباعة والتصوير</h3><p>طباعة المستندات والوثائق</p></div>
+<div class="card"><div class="icon">🎨</div><h3>التصميم والإعلانات</h3><p>الشعارات والإعلانات والهويات</p></div>
+<div class="card"><div class="icon">📷</div><h3>التصوير</h3><p>تصوير المستندات والصور</p></div>
+<div class="card"><div class="icon">📑</div><h3>التجليد والتغليف</h3><p>تجهيز وتنسيق المستندات</p></div>
+<div class="card"><div class="icon">💻</div><h3>خدمات الحاسوب</h3><p>الكتابة والتنسيق والخدمات الرقمية</p></div>
+<div class="card"><div class="icon">📱</div><h3>الخدمات الرقمية</h3><p>خدمات إلكترونية متنوعة</p></div>
+</div>
+</section>
+
+<section id="orders">
+<h2 class="title">طلبات العملاء</h2>
+<div class="panel">
+<h3>تقديم طلب جديد</h3>
+<p>يمكنك إرسال طلبك مباشرة عبر واتساب.</p>
+<a class="btn" href="https://wa.me/23560602749">إرسال طلب عبر واتساب</a>
+</div>
+</section>
+
+<section id="payment">
+<h2 class="title">طرق الدفع المتاحة</h2>
+<div class="grid">
+<div class="card">
+<div class="icon">🏦</div>
+<h3>بنكك</h3>
+<p>رقم الحساب: 5886692</p>
+<p>محمد عبدالله إسحاق إدريس</p>
+</div>
+<div class="card">
+<div class="icon">📲</div>
+<h3>Tigo Cash</h3>
+<p>+23599137484</p>
+</div>
+<div class="card">
+<div class="icon">📱</div>
+<h3>Airtel Money</h3>
+<p>تفاصيل الدفع عند التواصل</p>
+</div>
+<div class="card">
+<div class="icon">💵</div>
+<h3>الدفع النقدي</h3>
+<p>في مقر المكتبة</p>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<h2 class="title">تواصل معنا</h2>
+<div class="panel">
+<p>📞 60602749</p>
+<p>📞 96669960</p>
+<p>📞 96669950</p>
+<p>📍 مخيم بريجن، السوق الكبير، شرق جنوب محطة ركشات</p>
+<a class="btn" href="https://wa.me/23560602749">تواصل عبر واتساب</a>
+</div>
+</section>
+
+</main>
+
+<footer>
+<strong>مكتبة دار السعادة | Dar Al Saada</strong>
+<p>الجودة والإبداع في خدمة أعمالكم</p>
+جميع الحقوق محفوظة © 2026
+</footer>
+
+<script>
+const search=document.getElementById("search");
+search.addEventListener("input",function(){
+const q=this.value.trim().toLowerCase();
+document.querySelectorAll(".card").forEach(card=>{
+card.style.display=card.textContent.toLowerCase().includes(q)?"":"none";
+});
+});
+</script>
+
+</body>
+</html>
